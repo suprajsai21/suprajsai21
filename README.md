@@ -5,17 +5,17 @@ I work on power-grid protection, ESP32 devices and AI web apps.
 
 **Looking for an internship or job.** Reach me on [LinkedIn](https://www.linkedin.com/in/supraj-sai-r-p-901a112a1).
 
-## 🥈 2nd place, Atomic Hack India 2026
+## 🥈 Atomic Hack India 2026 winner: 2nd place
 
 **ROSATOM × IIT Bombay · Team lead and technical lead, Team VALs**
 
-[![The 220 kV grid we designed protection for, with nuclear, solar and hydro plants](https://raw.githubusercontent.com/suprajsai21/atomic-hack-zdop/main/images/grid.svg)](https://github.com/suprajsai21/atomic-hack-zdop)
+[![The 220 kV grid we designed protection for, with nuclear, solar and hydro plants](https://raw.githubusercontent.com/suprajsai21/atomic-hack-winner/main/images/grid.svg)](https://github.com/suprajsai21/atomic-hack-winner)
 
 We designed and simulated earth-fault protection for a 220 kV line beside a nuclear plant. Both ends trip in 0.11 seconds, with no false trips in our tests. Adding a signal between the two ends cut that to about 0.025 seconds in simulation.
 
 The prize is a sponsored research trip to Moscow.
 
-**[See the project](https://github.com/suprajsai21/atomic-hack-zdop)** · REPEAT VISION, power-system protection, fault analysis
+**[See the project](https://github.com/suprajsai21/atomic-hack-winner)** · REPEAT VISION, power-system protection, fault analysis
 
 ## More projects
 
