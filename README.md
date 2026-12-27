@@ -1,7 +1,7 @@
 # Supraj Sai R P
 
 Electronics Engineering (VLSI Design and Technology) student at RMK Engineering College, 2025–2029.
-I work on power-grid protection, ESP32 devices and AI web apps.
+I work on power-grid protection, embedded systems and AI web apps.
 
 **Looking for an internship or job.** Reach me on [LinkedIn](https://www.linkedin.com/in/supraj-sai-r-p-901a112a1).
 
@@ -21,7 +21,7 @@ The prize is a sponsored research trip to Moscow.
 
 ### [AirMind](https://github.com/suprajsai21/MY-PROJECTS-IN-COLLEGE)
 
-**First Prize, National Science Day 2026.** An ESP32 monitor for air quality, temperature, occupancy and energy use on campus, with a live web dashboard and automatic fan control.
+**First Prize, National Science Day 2026.** An embedded system that monitors air quality, temperature, occupancy and energy use on campus, with a live web dashboard and automatic fan control.
 
 C++ (Arduino), ESP32, Python, scikit-learn
 
