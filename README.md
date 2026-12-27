@@ -1,7 +1,7 @@
 # Supraj Sai R P
 
 Electronics Engineering (VLSI Design and Technology) student at RMK Engineering College, 2025–2029.
-I work on power-grid protection, embedded systems and AI web apps.
+I work on power-grid(ATOMIC and HYBRID GRID) protection, embedded systems and AI web apps.
 
 **Looking for an internship or job.** Reach me on [LinkedIn](https://www.linkedin.com/in/supraj-sai-r-p-901a112a1).
 
