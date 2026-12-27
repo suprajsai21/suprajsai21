@@ -5,7 +5,9 @@ I work on power-grid(ATOMIC and HYBRID GRID) protection, embedded systems and AI
 
 **Looking for an internship or job.** Reach me on [LinkedIn](https://www.linkedin.com/in/supraj-sai-r-p-901a112a1).
 
-## 🥈 Atomic Hack India 2026 winner: 2nd place
+## Atomic and power systems
+
+### 🥈 Atomic Hack India 2026 winner: 2nd place
 
 **ROSATOM × IIT Bombay · Team lead and technical lead, Team VALs**
 
@@ -17,13 +19,23 @@ The prize is a sponsored research trip to Moscow.
 
 **[See the project](https://github.com/suprajsai21/atomic-hack-winner)** · REPEAT VISION, power-system protection, fault analysis
 
-## More projects
+## Embedded systems
 
 ### [AirMind](https://github.com/suprajsai21/MY-PROJECTS-IN-COLLEGE)
 
 **First Prize, National Science Day 2026.** An embedded system that monitors air quality, temperature, occupancy and energy use on campus, with a live web dashboard and automatic fan control.
 
 C++ (Arduino), ESP32, Python, scikit-learn
+
+## VLSI
+
+### UART in Verilog (in progress)
+
+A circuit that sends and receives serial data, one byte at a time. It's tested in simulation, and the code will be public soon.
+
+Verilog, Icarus Verilog, Verilator, Yosys
+
+## AI web apps
 
 ### [Day 16](https://github.com/suprajsai21/day16)
 
