@@ -29,9 +29,9 @@ C++ (Arduino), ESP32, Python, scikit-learn
 
 ## VLSI
 
-### UART in Verilog (in progress)
+### [UART in Verilog](https://github.com/suprajsai21/VLSI-PROJECTS/tree/main/uart)
 
-A circuit that sends and receives serial data, one byte at a time. It's tested in simulation, and the code will be public soon.
+A circuit that sends and receives serial data, one byte at a time. It's tested in simulation, not yet on an FPGA board.
 
 Verilog, Icarus Verilog, Verilator, Yosys
 
