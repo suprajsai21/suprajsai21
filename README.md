@@ -23,6 +23,8 @@ The prize is a sponsored research trip to Moscow.
 
 ### [Earth-fault relay chip](https://github.com/suprajsai21/earth-fault-relay-chip)
 
+[![Relay A in simulation: the fault current passes the stage I setting, and the relay trips 108 ms after the fault starts](https://raw.githubusercontent.com/suprajsai21/earth-fault-relay-chip/main/docs/images/trip.svg)](https://github.com/suprajsai21/earth-fault-relay-chip)
+
 The protection relay from our Atomic Hack project, redesigned as digital hardware. In simulation it trips 108 ms after a fault, with no false trips in the final tests. Testing also exposed a teleprotection flaw that our original model had hidden, now fixed.
 
 It fits in about a third of a small FPGA, according to the design tools. It hasn't been run on a board yet.
