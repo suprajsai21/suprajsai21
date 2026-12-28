@@ -45,6 +45,14 @@ Verilog, Icarus Verilog, Verilator, Yosys
 
 C++ (Arduino), ESP32, Python, scikit-learn
 
+### Air Brain X circuit board
+
+![3D view of the Air Brain X circuit board, with sensor connectors along the front edge](https://raw.githubusercontent.com/suprajsai21/suprajsai21/main/images/air-brain-x-pcb.png)
+
+A 140 × 110 mm, two-layer board that connects an ESP32 to air, water and power sensors, and controls a fan and a pump. All 121 parts are placed. Routing the tracks is the next step, so this is a 3D view, not a finished board.
+
+KiCad, SKiDL, ESP32
+
 ## AI web apps
 
 ### [Day 16](https://github.com/suprajsai21/day16)
