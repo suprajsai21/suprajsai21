@@ -1,7 +1,7 @@
 # Supraj Sai R P
 
 Electronics Engineering (VLSI Design and Technology) student at RMK Engineering College, 2025–2029.
-I work on power-grid(ATOMIC and HYBRID GRID) protection, embedded systems and AI web apps.
+I work on chip design, power-grid (atomic and hybrid grid) protection, embedded systems and AI web apps.
 
 **Looking for an internship or job.** Reach me on [LinkedIn](https://www.linkedin.com/in/supraj-sai-r-p-901a112a1).
 
@@ -19,6 +19,22 @@ The prize is a sponsored research trip to Moscow.
 
 **[See the project](https://github.com/suprajsai21/atomic-hack-winner)** · REPEAT VISION, power-system protection, fault analysis
 
+## VLSI
+
+### [Earth-fault relay chip](https://github.com/suprajsai21/earth-fault-relay-chip)
+
+The protection relay from our Atomic Hack project, redesigned as digital hardware. In simulation it trips 108 ms after a fault, with no false trips in the final tests. Testing also exposed a teleprotection flaw that our original model had hidden, now fixed.
+
+It fits in about a third of a small FPGA, according to the design tools. It hasn't been run on a board yet.
+
+SystemVerilog, Python, formal verification, Yosys, nextpnr
+
+### [UART in Verilog](https://github.com/suprajsai21/VLSI-PROJECTS/tree/main/uart)
+
+A circuit that sends and receives serial data, one byte at a time. It's tested in simulation, not yet on an FPGA board.
+
+Verilog, Icarus Verilog, Verilator, Yosys
+
 ## Embedded systems
 
 ### [AirMind](https://github.com/suprajsai21/MY-PROJECTS-IN-COLLEGE)
@@ -26,14 +42,6 @@ The prize is a sponsored research trip to Moscow.
 **First Prize, National Science Day 2026.** An embedded system that monitors air quality, temperature, occupancy and energy use on campus, with a live web dashboard and automatic fan control.
 
 C++ (Arduino), ESP32, Python, scikit-learn
-
-## VLSI
-
-### [UART in Verilog](https://github.com/suprajsai21/VLSI-PROJECTS/tree/main/uart)
-
-A circuit that sends and receives serial data, one byte at a time. It's tested in simulation, not yet on an FPGA board.
-
-Verilog, Icarus Verilog, Verilator, Yosys
 
 ## AI web apps
 
@@ -51,6 +59,7 @@ TypeScript, Next.js, Vitest, Playwright
 
 ## Tools I've used
 
+- **Chip design:** SystemVerilog, Verilog, Icarus Verilog, Verilator, Yosys, SymbiYosys (formal proofs), nextpnr (FPGA)
 - **Power systems:** REPEAT VISION, fault analysis, relay settings
 - **Embedded:** C++ (Arduino), ESP32, gas, temperature, motion and current sensors
 - **Web:** TypeScript, React, Next.js, Node.js
